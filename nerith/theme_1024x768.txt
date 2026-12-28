@@ -1,7 +1,7 @@
 # Ventoy | by Mowftee
 title-text: " "
 desktop-image-scale-method: "stretch"
-desktop-color: "#080808"
+desktop-color: "#000000"
 terminal-font: "Unifont Regular 16"
 
 + image {

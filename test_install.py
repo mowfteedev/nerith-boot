@@ -58,7 +58,7 @@ class InstallerTest(unittest.TestCase):
             self.assertTrue(Path(f.removeprefix("/ventoy/")).is_file())
         for f in theme["file"]:
             text = Path(f.removeprefix("/ventoy/")).read_text()
-            self.assertIn("#080808", text)
+            self.assertIn("#000000", text)
             menu = text.split("+ boot_menu {")[1].split("}")[0]
             values = dict(line.strip().split(" = ") for line in menu.strip().splitlines())
             self.assertEqual(int(values["height"]), 6 * (int(values["item_height"]) + int(values["item_spacing"])))
