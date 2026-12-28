@@ -1,8 +1,8 @@
 # Nerith Boot
 
-Giao diện Ventoy by Mowftee với nền đen, điểm nhấn xanh bạc hà và 7 mục mỗi trang. Dùng ↑ ↓ để cuộn.
+Giao diện Ventoy by Mowftee với nền đen, điểm nhấn trắng và 6 mục mỗi trang. Dùng ↑ ↓ để cuộn.
 
-![Menu Ventoy Nerith khi cuộn đến cuối danh sách ISO](preview.png)
+![Menu Ventoy Nerith với 6 mục](preview.png)
 
 ## Cài trên Linux
 
