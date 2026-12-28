@@ -1,0 +1,81 @@
+# Ventoy | by Mowftee
+title-text: " "
+desktop-image-scale-method: "stretch"
+desktop-color: "#07090C"
+terminal-font: "Unifont Regular 16"
+
++ image {
+ left = 13
+ top = 132
+ file = "stack800x600.png"
+}
++ image {
+ left = 315
+ top = 108
+ file = "head14.png"
+}
++ image {
+ left = 96%-445
+ top = 94%-1
+ file = "keys800.png"
+}
++ boot_menu {
+ left = 315
+ top = 195
+ width = 440
+ height = 203
+ item_font = "Meadow Regular 14"
+ item_color = "#CDD5E0"
+ selected_item_color = "#7AF6DC"
+ item_height = 27
+ item_padding = 0
+ item_spacing = 2
+ icon_width = 15
+ icon_height = 15
+ item_icon_space = 8
+ selected_item_pixmap_style = "sel14_*.png"
+}
++ label {
+ left = 70%
+ width = 27%
+ top = 21%
+ align = "right"
+ id = "__timeout__"
+ text = "@TIMEOUT_NOTIFICATION_SHORT@"
+ color = "#E3E6ED"
+}
++ hbox {
+ left = 4%
+ top = 5%
+ width = 42%
+ height = 25
+ + label { text = "@VTOY_MEM_DISK@" color = "#65ebcf" align = "left" }
+}
++ hbox {
+ left = 53%
+ top = 5%
+ width = 42%
+ height = 25
+ + label { text = "@VTOY_ISO_RAW@" color = "#65ebcf" align = "left" }
+}
++ hbox {
+ left = 4%
+ top = 10%
+ width = 42%
+ height = 25
+ + label { text = "@VTOY_GRUB2_MODE@" color = "#65ebcf" align = "left" }
+}
++ hbox {
+ left = 53%
+ top = 10%
+ width = 42%
+ height = 25
+ + label { text = "@VTOY_WIMBOOT_MODE@" color = "#65ebcf" align = "left" }
+}
++ hbox {
+ left = 4%
+ top = 15%
+ width = 42%
+ height = 25
+ + label { text = "@VTOY_ISO_UEFI_DRV@" color = "#65ebcf" align = "left" }
+}
